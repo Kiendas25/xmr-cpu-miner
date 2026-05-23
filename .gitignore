@@ -1,0 +1,7 @@
+logs/
+*.log
+.xmrig.pid
+*.pid
+
+# Don't commit configs with real wallet addresses
+# (config templates with YOUR_XMR_WALLET_ADDRESS are safe)

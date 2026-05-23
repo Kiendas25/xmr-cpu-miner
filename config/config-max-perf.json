@@ -1,0 +1,47 @@
+{
+    "_comment": "Max performance profile: uses all threads at full power. Best when the PC is dedicated to mining.",
+    "autosave": false,
+    "cpu": {
+        "enabled": true,
+        "huge-pages": true,
+        "huge-pages-jit": true,
+        "hw-aes": null,
+        "priority": 5,
+        "memory-pool": true,
+        "yield": false,
+        "max-threads-hint": 100,
+        "asm": true,
+        "rx": [
+            {
+                "intensity": 1,
+                "threads": -1,
+                "affinity": -1
+            }
+        ]
+    },
+    "opencl": false,
+    "cuda": false,
+    "pools": [
+        {
+            "algo": "rx/0",
+            "coin": "XMR",
+            "url": "pool.hashvault.pro:443",
+            "user": "YOUR_XMR_WALLET_ADDRESS",
+            "pass": "x",
+            "rig-id": "home-rig-max",
+            "tls": true,
+            "keepalive": true
+        }
+    ],
+    "donate-level": 1,
+    "print-time": 30,
+    "retries": 5,
+    "retry-pause": 5,
+    "colors": true,
+    "http": {
+        "enabled": true,
+        "host": "127.0.0.1",
+        "port": 8080,
+        "restricted": true
+    }
+}

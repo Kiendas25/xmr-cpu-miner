@@ -1,0 +1,47 @@
+{
+    "_comment": "Low-power profile: uses fewer threads, lower priority. Good for mining while using the PC.",
+    "autosave": false,
+    "cpu": {
+        "enabled": true,
+        "huge-pages": true,
+        "huge-pages-jit": true,
+        "hw-aes": null,
+        "priority": 1,
+        "memory-pool": false,
+        "yield": true,
+        "max-threads-hint": 50,
+        "asm": true,
+        "rx": [
+            {
+                "intensity": 1,
+                "threads": -1,
+                "affinity": -1
+            }
+        ]
+    },
+    "opencl": false,
+    "cuda": false,
+    "pools": [
+        {
+            "algo": "rx/0",
+            "coin": "XMR",
+            "url": "pool.hashvault.pro:443",
+            "user": "YOUR_XMR_WALLET_ADDRESS",
+            "pass": "x",
+            "rig-id": "home-rig-lp",
+            "tls": true,
+            "keepalive": true
+        }
+    ],
+    "donate-level": 1,
+    "print-time": 60,
+    "retries": 5,
+    "retry-pause": 5,
+    "colors": true,
+    "http": {
+        "enabled": true,
+        "host": "127.0.0.1",
+        "port": 8080,
+        "restricted": true
+    }
+}
